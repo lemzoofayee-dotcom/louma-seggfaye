@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://seggfaye.com/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -27,7 +27,7 @@
 
   <url>
     <loc>https://seggfaye.com/epicerie-africaine.html</loc>
-    <lastmod>2026-10-11</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -95,7 +95,7 @@
   </url>
   <url>
     <loc>https://seggfaye.com/blog/recette-thiebou-diagga.html</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -119,7 +119,7 @@
   </url>
   <url>
     <loc>https://seggfaye.com/blog/comment-conserver-le-guedj.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -131,7 +131,7 @@
   </url>
   <url>
     <loc>https://seggfaye.com/atlas-poissons-wolof.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -161,19 +161,19 @@
   </url>
   <url>
     <loc>https://seggfaye.com/blog/quest-ce-que-le-guedj.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/blog/recette-thieboudienne-authentique.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/blog/acheter-guedj-france.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://seggfaye.com/blog/guide-netetou-soumbala.html</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -263,7 +263,7 @@
   </url>
   <url>
     <loc>https://seggfaye.com/blog/recette-soupoukandja.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -315,7 +315,7 @@
   </url>
   <url>
     <loc>https://seggfaye.com/blog/plats-senegalais.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -381,7 +381,7 @@
   </url>
   <url>
     <loc>https://seggfaye.com/blog/recette-caldou-senegalais.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -393,20 +393,20 @@
   </url>
   <url>
     <loc>https://seggfaye.com/blog/acheter-guedj-europe.html</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/blog/acheter-guedj-amerique-nord.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- /BLOG -->  <!-- CATEGORIES -->
   <url>
     <loc>https://seggfaye.com/categories/produits-halieutiques.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -447,25 +447,25 @@
   </url>
   <url>
     <loc>https://seggfaye.com/produits/crevettes-sechees.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/yoxos.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/pagne.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/tuffa.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -477,43 +477,43 @@
   </url>
   <url>
     <loc>https://seggfaye.com/produits/guej-yass.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/guej-beurre.html</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/guej-beur-casamance.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/guej-sol.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/guej-kong.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/guej-tambajang.html</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/guej-toumboulan.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -543,25 +543,25 @@
   </url>
   <url>
     <loc>https://seggfaye.com/produits/netetu-dom.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/netetu-barre.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/netetu-mix.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/netetu-poudre.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -657,13 +657,13 @@
   </url>
   <url>
     <loc>https://seggfaye.com/produits/tiguadegue-500.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/tigadegue-250.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -729,13 +729,13 @@
   </url>
   <url>
     <loc>https://seggfaye.com/produits/yaboye.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seggfaye.com/produits/poisson-sompate.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -778,11 +778,11 @@
   </url>
   <url>
     <loc>https://seggfaye.com/en/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-11-17</lastmod>
   </url>
   <url>
     <loc>https://seggfaye.com/en/shop.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-23</lastmod>
   </url>
   <url>
     <loc>https://seggfaye.com/en/african-christmas-food.html</loc>
@@ -794,7 +794,7 @@
   </url>
   <url>
     <loc>https://seggfaye.com/en/thieboudienne-recipe.html</loc>
-    <lastmod>2026-09-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://seggfaye.com/en/dawadawa-iru-soumbala.html</loc>
@@ -818,7 +818,7 @@
   </url>
   <url>
     <loc>https://seggfaye.com/en/guedj-senegalese-dried-fish.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-11-23</lastmod>
   </url>
   <url>
     <loc>https://seggfaye.com/en/baobab-powder-bouye.html</loc>
