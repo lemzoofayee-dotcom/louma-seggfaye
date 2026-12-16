@@ -138,6 +138,13 @@ document.addEventListener('click', function(e){
 .fish-band-txt .fish-prix{color:var(--gold-lt);font-weight:600}
 .fish-band-txt .fish-liv{color:var(--muted);font-size:.92rem}
 </style>
+<style>.ann-std{font-style:normal}.ann:has(.ann-noel) .ann-std{display:none}
+.ann:has(.ann-noel){background:linear-gradient(90deg,#4a0d17,#7a1526,#9b1c31,#7a1526,#4a0d17);background-size:300% 100%;color:#f3d98b;border-bottom:1px solid #c9a84c;letter-spacing:.06em}
+.ann-noel span{color:#c9a84c;opacity:1}
+.ann-noel::before,.ann-noel::after{content:"✨";display:inline-block;margin:0 .6rem;animation:ann-twinkle 1.8s ease-in-out infinite}
+.ann-noel::after{animation-delay:.9s}
+@keyframes ann-twinkle{0%,100%{opacity:.35;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}
+@media (prefers-reduced-motion:reduce){.ann-noel::before,.ann-noel::after{animation:none}}</style>
 </head>
 <body>
 <!-- ANN BAR -->
@@ -155,12 +162,14 @@ document.addEventListener('click', function(e){
 <div id="cursor-ring"></div>
 
 <div class="ann">
-  Livraison France &amp; Europe
+  <strong class="ann-noel">🎄 Joyeuses fêtes ! Livraison avant Noël : commandez jusqu'au vendredi 18 décembre<span>✦</span>+33 6 52 65 03 95</strong>
+  <em class="ann-std">Livraison France &amp; Europe
   <span>✦</span>
   Louma by Seggfaye — Votre marché africain en ligne
   <span>✦</span>
-  +33 6 52 65 03 95
+  +33 6 52 65 03 95</em>
 </div>
+<script>if(new Date()>=new Date("2026-12-19T00:00:00+01:00"))document.querySelectorAll(".ann-noel").forEach(function(e){e.remove()});</script>
 <!-- NAV -->
 <div class="nav-outer">
 <nav>
