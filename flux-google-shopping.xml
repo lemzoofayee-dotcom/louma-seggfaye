@@ -482,8 +482,8 @@
     <g:description>Confiture artisanale de maad (Saba senegalensis), fruit sauvage acidulé typique du Sénégal. Préparée de manière traditionnelle avec du sucre. Un goût unique introuvable en supermarché.</g:description>
     <g:link>https://seggfaye.com/produits/maad-confi.html</g:link>
     <g:image_link>https://seggfaye.com/maad-confi2.webp</g:image_link>
-    <g:price>25.00 EUR</g:price>
-    <g:availability>out_of_stock</g:availability>
+    <g:price>30.00 EUR</g:price>
+    <g:availability>in_stock</g:availability>
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
@@ -643,7 +643,7 @@
     <g:link>https://seggfaye.com/produits/diwnior-500.html</g:link>
     <g:image_link>https://seggfaye.com/diwnior.webp</g:image_link>
     <g:price>20.00 EUR</g:price>
-    <g:availability>out_of_stock</g:availability>
+    <g:availability>in_stock</g:availability>
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
@@ -659,7 +659,7 @@
     <g:link>https://seggfaye.com/produits/diwnior-1l.html</g:link>
     <g:image_link>https://seggfaye.com/diwnior.webp</g:image_link>
     <g:price>40.00 EUR</g:price>
-    <g:availability>out_of_stock</g:availability>
+    <g:availability>in_stock</g:availability>
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
