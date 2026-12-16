@@ -489,7 +489,7 @@ id: "maad-confi",
 nom: "Maad Confi",
 nomLocal: "Maad",
 categorie: "epices",
-prix: 25.00,
+prix: 30.00,
 unite: "par kg",
 prixAncien: null,
 badge: "Confiture",
@@ -498,7 +498,7 @@ description: "Confiture artisanale de maad (Saba senegalensis), fruit sauvage ac
 origine: "Sénégal — Cueillette sauvage, fruit de saison",
 goutPlus: "Le maad a un goût acidulé-sucré unique, entre le citron vert et la mangue verte. En confiture, cette acidité est adoucie tout en gardant le caractère du fruit.",
 conseil: "Se tartine comme une confiture classique. Excellent avec du pain, des crêpes ou mélangé dans un yaourt. Se conserve plusieurs mois au frais.",
-stock: false,
+stock: true,
 nouveaute: false
 },
 {
@@ -669,7 +669,7 @@ description: "Beurre clarifié traditionnel sénégalais, fabriqué à partir de
 origine: "Sénégal — Élevage peul traditionnel",
 goutPlus: "Le diw nior a un goût de noisette prononcé impossible à retrouver dans le beurre clarifié occidental. C'est le ghee sénégalais, mais avec un caractère unique.",
 conseil: "Pour la cuisson (supporte les hautes températures) ou en touche finale sur le riz, le couscous ou le fondé. Un peu suffit, le goût est puissant.",
-stock: false,
+stock: true,
 nouveaute: false
 },
 {
@@ -686,7 +686,7 @@ description: "Format 1L du beurre clarifié traditionnel peul. Pour les grandes 
 origine: "Sénégal — Élevage peul traditionnel",
 goutPlus: "Grand format plus économique. Le diw nior se conserve longtemps sans réfrigération grâce à la clarification.",
 conseil: "Conserver à température ambiante dans un endroit sec. Se solidifie au froid, fond à température ambiante.",
-stock: false,
+stock: true,
 nouveaute: false
 },
 {
