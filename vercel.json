@@ -178,6 +178,21 @@
       "source": "/blog/thiere-couscous-mil-s%C3%A9n%C3%A9galais.html",
       "destination": "/blog/thiere-couscous-mil-senegalais.html",
       "permanent": true
+    },
+    {
+      "source": "/produits/pastels",
+      "destination": "/produits/pastels.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/niankatang",
+      "destination": "/blog/niankatang-riz-casamance.html",
+      "permanent": true
+    },
+    {
+      "source": "/produits/guej-",
+      "destination": "/blog/les-7-guedj-du-senegal.html",
+      "permanent": true
     }
   ]
 }
