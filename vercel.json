@@ -193,6 +193,16 @@
       "source": "/produits/guej-",
       "destination": "/blog/les-7-guedj-du-senegal.html",
       "permanent": true
+    },
+    {
+      "source": "/produits/:slug([^./]+)",
+      "destination": "/produits/:slug.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:slug([^./]+)",
+      "destination": "/blog/:slug.html",
+      "permanent": true
     }
   ]
 }
