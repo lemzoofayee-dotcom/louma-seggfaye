@@ -91,7 +91,7 @@ nouveaute: false
 id: "guej-yass",
 nom: "Guedj Yass",
 nomLocal: "",
-categorie: "mer",
+categorie: "guedj",
 prix: 6.00,
 unite: "par 100g",
 prixAncien: 7.00,
@@ -109,7 +109,7 @@ nouveaute: false
 id: "guej-beurre",
 nom: "Guedj Beurre",
 nomLocal: "",
-categorie: "mer",
+categorie: "guedj",
 prix: 10.00,
 unite: "par 200g",
 prixAncien: 12.00,
@@ -126,7 +126,7 @@ nouveaute: false
 id: "guej-beur-casamance",
 nom: "Guedj Beurre Casamance",
 nomLocal: "Guedj Beurre bi Casamance",
-categorie: "mer",
+categorie: "guedj",
 prix: 12.00,
 unite: "par 200g",
 prixAncien: null,
@@ -143,7 +143,7 @@ nouveaute: false
 id: "guej-sol",
 nom: "Guedj Sole",
 nomLocal: "",
-categorie: "mer",
+categorie: "guedj",
 prix: 4.00,
 unite: "par 100g",
 prixAncien: 6.00,
@@ -161,7 +161,7 @@ nouveaute: false
 id: "guej-kong",
 nom: "Guedj Kong",
 nomLocal: "",
-categorie: "mer",
+categorie: "guedj",
 prix: 3.00,
 unite: "par 100g",
 prixAncien: 5.00,
@@ -179,7 +179,7 @@ nouveaute: false
 id: "guej-tambajang",
 nom: "Guedj Tambajang",
 nomLocal: "",
-categorie: "mer",
+categorie: "guedj",
 prix: 3.00,
 unite: "par 100g",
 prixAncien: 5.00,
@@ -197,7 +197,7 @@ nouveaute: false
 id: "guej-toumboulan",
 nom: "Guedj Toumboulane",
 nomLocal: "",
-categorie: "mer",
+categorie: "guedj",
 prix: 3.00,
 unite: "par 100g",
 prixAncien: 5.00,
@@ -215,7 +215,7 @@ nouveaute: false
 id: "guej-tripo",
 nom: "Guedj Tripo",
 nomLocal: "",
-categorie: "mer",
+categorie: "guedj",
 prix: 6.00,
 unite: "par 200g",
 prixAncien: null,
@@ -233,7 +233,7 @@ nouveaute: true
 id: "guej-feuteu",
 nom: "Guedj Feuteu",
 nomLocal: "",
-categorie: "mer",
+categorie: "guedj",
 prix: 6.00,
 unite: "par 200g",
 prixAncien: null,
@@ -1022,11 +1022,14 @@ ${btnHtml}
 </div>`.trim();
 }
 function renderProduits() {
-const categories = ['mer', 'epices', 'cereales', 'beurres', 'plats', 'frais'];
+const categories = ['guedj', 'mer', 'epices', 'cereales', 'beurres', 'plats', 'frais'];
 categories.forEach(cat => {
 const grid = document.querySelector(`#cat-${cat} .cat-grid`);
 if (!grid) return;
 const produitsCat = PRODUITS.filter(p => p.categorie === cat);
+// Guedj : nouveautés en premier, ruptures en dernier
+const rang = p => !p.stock ? 2 : p.badge === 'Nouveau' ? 0 : 1;
+if (cat === 'guedj') produitsCat.sort((a, b) => rang(a) - rang(b));
 grid.innerHTML = produitsCat.map(buildProdCard).join('');
 });
 if (window._revealObserver) {
