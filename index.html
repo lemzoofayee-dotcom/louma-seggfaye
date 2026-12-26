@@ -389,14 +389,19 @@ document.addEventListener('click', function(e){
 <p>Votre marché africain en ligne — produits authentiques livrés partout en France et en Europe.</p>
 </div>
 <div class="cat-tabs reveal">
-<button class="cat-tab active" data-cat="mer">Fruits de mer</button>
+<button class="cat-tab active" data-cat="guedj">Guedj</button>
+<button class="cat-tab" data-cat="mer">Fruits de mer</button>
 <button class="cat-tab" data-cat="epices">Épices &amp; Condiments</button>
 <button class="cat-tab" data-cat="cereales">Céréales &amp; Farines</button>
 <button class="cat-tab" data-cat="beurres">Pâtes &amp; Beurres</button>
 <button class="cat-tab" data-cat="plats">Plats préparés</button>
 <button class="cat-tab" data-cat="frais">Poissons Frais</button>
 </div>
-<div class="cat-panel active" id="cat-mer">
+<div class="cat-panel active" id="cat-guedj">
+<div class="cat-grid">
+</div>
+</div>
+<div class="cat-panel" id="cat-mer">
 <div class="cat-grid">
 </div>
 </div>
@@ -759,12 +764,7 @@ document.addEventListener('click', function(e){
 <label for="produit">Produit</label>
 <select id="produit" name="produit">
 <option value="">Sélectionner un produit</option>
-<optgroup label="🐟 Fruits de mer séchés">
-<option>Crevettes séchées — 6,00 € / 100g</option>
-<option>Yoxos (huîtres séchées) — 6,00 € / 100g</option>
-<option>Pagne (coques) — 6,00 € / 100g</option>
-<option>Toufa — 6,00 € / 100g</option>
-<option>Yeet Maggi — 6,00 € / 100g</option>
+<optgroup label="🐟 Guedj">
 <option>Guedj Yass — 6,00 € / 100g</option>
 <option>Guedj Beurre — 10,00 € / 200g</option>
 <option>Guedj Beurre Casamance — 12,00 € / 200g</option>
@@ -772,6 +772,15 @@ document.addEventListener('click', function(e){
 <option>Guedj Kong — 3,00 € / 100g</option>
 <option>Guedj Tambajang — 3,00 € / 100g</option>
 <option>Guedj Toumboulane — 3,00 € / 100g</option>
+<option>Guedj Tripo — 6,00 € / 200g</option>
+<option>Guedj Feuteu — 6,00 € / 200g</option>
+</optgroup>
+<optgroup label="🦐 Fruits de mer séchés">
+<option>Crevettes séchées — 6,00 € / 100g</option>
+<option>Yoxos (huîtres séchées) — 6,00 € / 100g</option>
+<option>Pagne (coques) — 6,00 € / 100g</option>
+<option>Toufa — 6,00 € / 100g</option>
+<option>Yeet Maggi — 6,00 € / 100g</option>
 <option>Guerte Tooy — 8,00 € / kg</option>
 <option>Kong fumé — 30,00 € / 500g</option>
 <option>Kong fumé de Gambie — 30,00 € / 500g</option>
@@ -2180,7 +2189,7 @@ document.addEventListener('click', function(e){
   </ul>
 </nav>
 
-<script src="produits.js?v=20261226"></script>
+<script src="produits.js?v=20261226b"></script>
 <script>
 /* ── PARTICULES DORÉES HERO ── */
 (function() {

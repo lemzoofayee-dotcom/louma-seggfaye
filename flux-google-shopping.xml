@@ -43,7 +43,7 @@
   <item>
     <g:id>pagne</g:id>
     <g:title>Pagne (coques) (Pagne) — 100g</g:title>
-    <g:description>Coques cueillies à la main par les femmes dans la vase de la mangrove — ramassées ou récupérées en plongeant. Bouillies, décoquillées à la main, essorées au filet puis séchées au soleil 2 à 3 jours. Zéro machine, 100% artisanal.</g:description>
+    <g:description>Coques cueillies à la main par les femmes dans la vase de la mangrove — ramassées ou récupérées en plongeant. Bouillies, puis écrasées pour les ouvrir : la chair est triée à la main, essorée au filet puis séchée au soleil 2 à 3 jours. Zéro machine, 100% artisanal. Les coquilles, elles, servent à la construction.</g:description>
     <g:link>https://seggfaye.com/produits/pagne.html</g:link>
     <g:image_link>https://seggfaye.com/pagne-conv.webp</g:image_link>
     <g:price>6.00 EUR</g:price>
@@ -59,7 +59,7 @@
   <item>
     <g:id>tuffa</g:id>
     <g:title>Toufa (Touffa (tuffa)) — 100g</g:title>
-    <g:description>Escargot de mer des Îles du Saloum, cueilli à la main en même temps que les coques (pagne) dans la mangrove. Sorti de sa coquille puis séché au soleil pendant 3 à 4 jours. Contrairement aux coques qui sont bouillies, le toufa est séché directement après extraction. Aussi écrit « tuffa » ou « touffa ».</g:description>
+    <g:description>Escargot de mer des Îles du Saloum, cueilli à la main en même temps que les coques (pagne) dans la mangrove. On casse juste sa coquille pour en sortir la chair, séchée directement au soleil pendant 3 à 4 jours. Contrairement aux coques qui sont bouillies, le toufa est séché directement après extraction. Aussi écrit « tuffa » ou « touffa ».</g:description>
     <g:link>https://seggfaye.com/produits/tuffa.html</g:link>
     <g:image_link>https://seggfaye.com/tuffa.webp</g:image_link>
     <g:price>6.00 EUR</g:price>
@@ -108,7 +108,7 @@
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
-    <g:product_type>Poissons séchés &amp; fruits de mer</g:product_type>
+    <g:product_type>Guedj (poissons séchés)</g:product_type>
     <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
     <g:shipping_label>sec</g:shipping_label>
     <g:shipping_weight>180 g</g:shipping_weight>
@@ -124,7 +124,7 @@
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
-    <g:product_type>Poissons séchés &amp; fruits de mer</g:product_type>
+    <g:product_type>Guedj (poissons séchés)</g:product_type>
     <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
     <g:shipping_label>sec</g:shipping_label>
     <g:shipping_weight>280 g</g:shipping_weight>
@@ -140,7 +140,7 @@
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
-    <g:product_type>Poissons séchés &amp; fruits de mer</g:product_type>
+    <g:product_type>Guedj (poissons séchés)</g:product_type>
     <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
     <g:shipping_label>sec</g:shipping_label>
     <g:shipping_weight>280 g</g:shipping_weight>
@@ -159,7 +159,7 @@
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
-    <g:product_type>Poissons séchés &amp; fruits de mer</g:product_type>
+    <g:product_type>Guedj (poissons séchés)</g:product_type>
     <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
     <g:shipping_label>sec</g:shipping_label>
     <g:shipping_weight>180 g</g:shipping_weight>
@@ -178,7 +178,7 @@
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
-    <g:product_type>Poissons séchés &amp; fruits de mer</g:product_type>
+    <g:product_type>Guedj (poissons séchés)</g:product_type>
     <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
     <g:shipping_label>sec</g:shipping_label>
     <g:shipping_weight>180 g</g:shipping_weight>
@@ -196,7 +196,25 @@
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
-    <g:product_type>Poissons séchés &amp; fruits de mer</g:product_type>
+    <g:product_type>Guedj (poissons séchés)</g:product_type>
+    <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
+    <g:shipping_label>sec</g:shipping_label>
+    <g:shipping_weight>180 g</g:shipping_weight>
+  </item>
+  <item>
+    <g:id>guej-toumboulan</g:id>
+    <g:title>Guedj Toumboulane — 100g</g:title>
+    <g:description>Cartilages séchés d'ailerons de raies ou de requin (Gaindé Guéth = Lion de la mer). Très très rare — difficile à obtenir. Accélérateur de goût pour les condiments.</g:description>
+    <g:link>https://seggfaye.com/produits/guej-toumboulan.html</g:link>
+    <g:image_link>https://seggfaye.com/toumbulan.webp</g:image_link>
+    <g:additional_image_link>https://seggfaye.com/toumbulan1.webp</g:additional_image_link>
+    <g:additional_image_link>https://seggfaye.com/toumbulan2.webp</g:additional_image_link>
+    <g:price>3.00 EUR</g:price>
+    <g:availability>in_stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:brand>Louma by Seggfaye</g:brand>
+    <g:identifier_exists>false</g:identifier_exists>
+    <g:product_type>Guedj (poissons séchés)</g:product_type>
     <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
     <g:shipping_label>sec</g:shipping_label>
     <g:shipping_weight>180 g</g:shipping_weight>
@@ -213,7 +231,7 @@
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
-    <g:product_type>Poissons séchés &amp; fruits de mer</g:product_type>
+    <g:product_type>Guedj (poissons séchés)</g:product_type>
     <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
     <g:shipping_label>sec</g:shipping_label>
     <g:shipping_weight>280 g</g:shipping_weight>
@@ -230,28 +248,10 @@
     <g:condition>new</g:condition>
     <g:brand>Louma by Seggfaye</g:brand>
     <g:identifier_exists>false</g:identifier_exists>
-    <g:product_type>Poissons séchés &amp; fruits de mer</g:product_type>
+    <g:product_type>Guedj (poissons séchés)</g:product_type>
     <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
     <g:shipping_label>sec</g:shipping_label>
     <g:shipping_weight>280 g</g:shipping_weight>
-  </item>
-  <item>
-    <g:id>guej-toumboulan</g:id>
-    <g:title>Guedj Toumboulane — 100g</g:title>
-    <g:description>Cartilages séchés d'ailerons de raies ou de requin (Gaindé Guéth = Lion de la mer). Très très rare — difficile à obtenir. Accélérateur de goût pour les condiments.</g:description>
-    <g:link>https://seggfaye.com/produits/guej-toumboulan.html</g:link>
-    <g:image_link>https://seggfaye.com/toumbulan.webp</g:image_link>
-    <g:additional_image_link>https://seggfaye.com/toumbulan1.webp</g:additional_image_link>
-    <g:additional_image_link>https://seggfaye.com/toumbulan2.webp</g:additional_image_link>
-    <g:price>3.00 EUR</g:price>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Louma by Seggfaye</g:brand>
-    <g:identifier_exists>false</g:identifier_exists>
-    <g:product_type>Poissons séchés &amp; fruits de mer</g:product_type>
-    <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
-    <g:shipping_label>sec</g:shipping_label>
-    <g:shipping_weight>180 g</g:shipping_weight>
   </item>
   <item>
     <g:id>guerte-tooy</g:id>

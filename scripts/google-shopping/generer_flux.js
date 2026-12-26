@@ -13,6 +13,7 @@ const PRODUITS = new Function('window', 'document', code + '\nreturn PRODUITS;')
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const CATEGORIES = {
+  guedj: 'Guedj (poissons séchés)',
   mer: 'Poissons séchés & fruits de mer',
   epices: 'Épices & condiments',
   cereales: 'Céréales & farines',
