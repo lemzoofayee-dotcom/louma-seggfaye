@@ -125,7 +125,7 @@ document.addEventListener('click', function(e){
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/jakarta.woff2) format('woff2')}
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/jakarta.woff2) format('woff2')}
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/jakarta.woff2) format('woff2')}</style>
-<link rel="stylesheet" href="style.css?v=6"/>
+<link rel="stylesheet" href="style.css?v=7"/>
 <style>#preloader{position:fixed;inset:0;z-index:9999;background:#100d08;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .4s ease,visibility .4s ease}#preloader.hidden{opacity:0;visibility:hidden}.pre-logo{width:300px;height:300px;border-radius:50%;overflow:hidden;margin-bottom:2rem}.pre-logo img{width:100%;height:100%;object-fit:cover}.pre-name{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;letter-spacing:.25em;color:#f5f0e8;text-transform:uppercase}.pre-bar{width:160px;height:1.5px;background:rgba(201,168,76,.15);overflow:hidden}.pre-fill{height:100%;background:#c9a84c;animation:pre-load .3s ease-in-out forwards}@keyframes pre-load{from{width:0}to{width:100%}}</style>
 <style>
 .fish-band{background:var(--surface);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:1.6rem 16px}
@@ -924,7 +924,7 @@ document.addEventListener('click', function(e){
 <!-- CART OVERLAY -->
 <div class="cart-overlay" id="cart-overlay" onclick="cartSystem.close()"></div>
 <!-- CART DRAWER -->
-<div class="cart-drawer" id="cart-drawer">
+<div class="cart-drawer" id="cart-drawer" data-lenis-prevent>
 <div class="cart-header">
 <h3>🛒 Mon panier</h3>
 <button class="cart-close" onclick="cartSystem.close()">✕</button>
@@ -1618,6 +1618,7 @@ document.addEventListener('click', function(e){
       if (!c) return;
       const eur = v => v.toFixed(2).replace('.',',') + ' €';
       const total = this.grandTotal();
+      const payUrl = 'https://paypal.me/' + PAYPAL_ME + '/' + total.toFixed(2) + 'EUR';
       const produitStr = this.items.map(i => i.qty + '× ' + i.name).join(', ');
       const cp = (document.getElementById('cart-cp')?.value || '').trim();
       const sel = document.getElementById('cart-country');
@@ -1629,7 +1630,7 @@ document.addEventListener('click', function(e){
       if (d > 0) detail += '\nCode promo ' + this.activePromo + ' : -' + eur(d);
       detail += '\nLivraison : ' + eur(this.shippingCost());
       detail += '\nTotal : ' + eur(total);
-      const msg = 'Commande PayPal.me (à vérifier : paiement reçu ?)\n' + detail
+      const msg = '⚠️ PAS ENCORE PAYÉ (PayPal) : ne rien envoyer avant d\'avoir vu l\'argent\n' + detail
         + '\n\nClient : ' + c.nom + '\nTél : ' + c.tel + '\nE-mail : ' + c.email + '\nLivraison à : ' + adresseComplete;
       // Un seul enregistrement et un seul e-mail à Lamine par panier, même si le client reclique
       if (this.lastPayPalMeMsg !== msg) {
@@ -1642,22 +1643,29 @@ document.addEventListener('click', function(e){
           fetch('https://formspree.io/f/xpqkwvlb', {
             method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, keepalive: true,
             body: JSON.stringify({
-              _subject: 'Commande PayPal ' + eur(total) + ' : ' + c.nom + ' (' + c.ville + ')',
+              _subject: '⚠️ PAS ENCORE PAYÉ ' + eur(total) + ' : ' + c.nom + ' (' + c.ville + ')',
+              statut: "PAS ENCORE PAYÉ. N'envoie rien avant d'avoir vu " + eur(total) + " dans PayPal (mail « Vous avez reçu de l'argent »). Rien reçu ? Relance le client : téléphone et e-mail ci-dessous.",
+              lien_pour_payer: payUrl,
               commande: detail,
               total: eur(total),
               nom: c.nom,
               adresse_livraison: adresseComplete,
               telephone: c.tel,
-              email: c.email,
-              a_verifier: "Le client vient d'ouvrir PayPal : la commande est payée seulement si le mail PayPal « Vous avez reçu de l'argent » arrive avec ce montant."
+              email: c.email
             })
           }).catch(() => {});
         } catch (_) {}
       }
       if (typeof gtag === 'function') gtag('event', 'paypalme_order', { value: total, currency: 'EUR' });
-      window.open('https://paypal.me/' + PAYPAL_ME + '/' + total.toFixed(2) + 'EUR', '_blank');
+      window.open(payUrl, '_blank');
+      // Rappel qui reste à l'écran : la commande n'est validée qu'une fois payée (effacé si le panier change)
+      const pp = document.getElementById('paypal-button-container');
+      if (pp) pp.innerHTML = '<div role="status" style="border:1px solid var(--gold);border-radius:.8rem;padding:1rem;text-align:center">'
+        + '<p style="margin:0 0 .8rem"><strong>Il reste à payer ' + eur(total) + '</strong><br>Votre commande sera préparée dès que le paiement est reçu. Si PayPal ne s\'est pas ouvert, touchez ce bouton :</p>'
+        + '<a class="btn btn-gold" style="width:100%;justify-content:center" href="' + payUrl + '" target="_blank" rel="noopener">Payer ' + eur(total) + ' sur PayPal</a></div>';
+      if (pp) pp.scrollIntoView({ block: 'center' });
       const n = document.getElementById('cart-notif');
-      if (n) { n.textContent = 'Commande transmise à Lamine ✅ Finalisez le paiement dans PayPal'; n.classList.add('show'); setTimeout(() => n.classList.remove('show'), 6000); }
+      if (n) { n.textContent = 'Il reste à payer dans PayPal pour valider votre commande'; n.classList.add('show'); setTimeout(() => n.classList.remove('show'), 6000); }
     },
 
     open() {
