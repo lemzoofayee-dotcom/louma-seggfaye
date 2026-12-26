@@ -47,3 +47,7 @@ a.recipe-card{display:block;text-decoration:none;color:inherit;}
 .cart-pp-title{font-size:.78rem;font-weight:700;color:var(--cream);margin:0 0 .4rem;}
 .cart-pp-input{display:block;width:100%;box-sizing:border-box;margin-bottom:.4rem;background:var(--surface-2);border:1px solid var(--border);color:var(--cream);border-radius:10px;padding:.5rem .8rem;font-size:16px;font-family:'Plus Jakarta Sans',sans-serif;outline:none;transition:border-color .2s;}
 .cart-pp-input:focus{border-color:var(--gold);}
+/* Panier : tout le panneau défile (sinon le bouton PayPal reste sous l'écran sur téléphone) */
+.cart-drawer{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;}
+.cart-drawer .cart-items{flex:1 0 auto;overflow:visible;}
+.cart-drawer .cart-header{position:sticky;top:0;z-index:2;background:var(--bg-2);}
