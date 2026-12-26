@@ -1618,6 +1618,7 @@ document.addEventListener('click', function(e){
       if (!c) return;
       const eur = v => v.toFixed(2).replace('.',',') + ' €';
       const total = this.grandTotal();
+      const payUrl = 'https://paypal.me/' + PAYPAL_ME + '/' + total.toFixed(2) + 'EUR';
       const produitStr = this.items.map(i => i.qty + '× ' + i.name).join(', ');
       const cp = (document.getElementById('cart-cp')?.value || '').trim();
       const sel = document.getElementById('cart-country');
@@ -1629,7 +1630,7 @@ document.addEventListener('click', function(e){
       if (d > 0) detail += '\nCode promo ' + this.activePromo + ' : -' + eur(d);
       detail += '\nLivraison : ' + eur(this.shippingCost());
       detail += '\nTotal : ' + eur(total);
-      const msg = 'Commande PayPal.me (à vérifier : paiement reçu ?)\n' + detail
+      const msg = '⚠️ PAS ENCORE PAYÉ (PayPal) : ne rien envoyer avant d\'avoir vu l\'argent\n' + detail
         + '\n\nClient : ' + c.nom + '\nTél : ' + c.tel + '\nE-mail : ' + c.email + '\nLivraison à : ' + adresseComplete;
       // Un seul enregistrement et un seul e-mail à Lamine par panier, même si le client reclique
       if (this.lastPayPalMeMsg !== msg) {
@@ -1642,22 +1643,28 @@ document.addEventListener('click', function(e){
           fetch('https://formspree.io/f/xpqkwvlb', {
             method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, keepalive: true,
             body: JSON.stringify({
-              _subject: 'Commande PayPal ' + eur(total) + ' : ' + c.nom + ' (' + c.ville + ')',
+              _subject: '⚠️ PAS ENCORE PAYÉ ' + eur(total) + ' : ' + c.nom + ' (' + c.ville + ')',
+              statut: "PAS ENCORE PAYÉ. N'envoie rien avant d'avoir vu " + eur(total) + " dans PayPal (mail « Vous avez reçu de l'argent »). Rien reçu ? Relance le client : téléphone et e-mail ci-dessous.",
+              lien_pour_payer: payUrl,
               commande: detail,
               total: eur(total),
               nom: c.nom,
               adresse_livraison: adresseComplete,
               telephone: c.tel,
-              email: c.email,
-              a_verifier: "Le client vient d'ouvrir PayPal : la commande est payée seulement si le mail PayPal « Vous avez reçu de l'argent » arrive avec ce montant."
+              email: c.email
             })
           }).catch(() => {});
         } catch (_) {}
       }
       if (typeof gtag === 'function') gtag('event', 'paypalme_order', { value: total, currency: 'EUR' });
-      window.open('https://paypal.me/' + PAYPAL_ME + '/' + total.toFixed(2) + 'EUR', '_blank');
+      window.open(payUrl, '_blank');
+      // Rappel qui reste à l'écran : la commande n'est validée qu'une fois payée (effacé si le panier change)
+      const pp = document.getElementById('paypal-button-container');
+      if (pp) pp.innerHTML = '<div role="status" style="border:1px solid var(--gold);border-radius:.8rem;padding:1rem;text-align:center">'
+        + '<p style="margin:0 0 .8rem"><strong>Il reste à payer ' + eur(total) + '</strong><br>Votre commande sera préparée dès que le paiement est reçu. Si PayPal ne s\'est pas ouvert, touchez ce bouton :</p>'
+        + '<a class="btn btn-gold" style="width:100%;justify-content:center" href="' + payUrl + '" target="_blank" rel="noopener">Payer ' + eur(total) + ' sur PayPal</a></div>';
       const n = document.getElementById('cart-notif');
-      if (n) { n.textContent = 'Commande transmise à Lamine ✅ Finalisez le paiement dans PayPal'; n.classList.add('show'); setTimeout(() => n.classList.remove('show'), 6000); }
+      if (n) { n.textContent = 'Il reste à payer dans PayPal pour valider votre commande'; n.classList.add('show'); setTimeout(() => n.classList.remove('show'), 6000); }
     },
 
     open() {
