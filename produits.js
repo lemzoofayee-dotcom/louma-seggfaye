@@ -224,7 +224,7 @@ image: "guedj-tripo-1.webp",
 gallery: ["guedj-tripo-1.webp", "guedj-tripo-2.webp"],
 description: "Guedj de tripo : un poisson plat séché entier, brun d'un côté et clair de l'autre. Demandé par la communauté, il rejoint la famille des guedj de Louma.",
 origine: "Îles du Saloum, Sénégal",
-goutPlus: "Le tripo est un poisson plat : une face brun foncé, une face claire. C'est l'un des deux guedj que la communauté nous a réclamés dans les commentaires de notre carrousel des 8 guedj du Sénégal. Il nous vient des Îles du Saloum.",
+goutPlus: "Le tripo est un poisson plat : une face brun foncé, une face claire. Sur les photos, c'est le même poisson, vu des deux côtés. C'est l'un des deux guedj que la communauté nous a réclamés dans les commentaires de notre carrousel des 8 guedj du Sénégal. Il nous vient des Îles du Saloum.",
 conseil: "Comme la plupart des guedj : on le lave, on coupe un morceau et on le plonge dans la marmite. Un petit morceau suffit pour parfumer la sauce.",
 stock: true,
 nouveaute: true
