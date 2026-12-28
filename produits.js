@@ -921,7 +921,7 @@ badge: "Carton 5kg",
 image: "seude.webp",
 description: "Barracuda (seude) congelé en carton de 5kg. Grand poisson prédateur à chair ferme et goûteuse. Apprécié pour sa texture dense qui tient bien à la cuisson.",
 origine: "Sénégal — Pêche artisanale côtière",
-goutPlus: "Le yaboye (Sardinella aurita) est le poisson le plus consommé au Sénégal. C'est aussi la base du kéthiakh : salé en couches puis fumé, il devient un tout autre produit. Vendu au kilo, pas au carton.",
+goutPlus: "Le seude, c'est le barracuda, qu'on appelle aussi « brochet de mer ». Chair dense et goûteuse qui tient à la cuisson : c'est le poisson qu'on choisit quand on veut des morceaux qui restent entiers.",
 conseil: "Décongeler au réfrigérateur. Idéal grillé ou en darnes dans le thiéboudienne. Sa chair ferme ne se défait pas à la cuisson.",
 stock: true,
 nouveaute: false
