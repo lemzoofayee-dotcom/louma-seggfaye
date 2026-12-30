@@ -51,3 +51,21 @@ a.recipe-card{display:block;text-decoration:none;color:inherit;}
 .cart-drawer{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;}
 .cart-drawer .cart-items{flex:1 0 auto;overflow:visible;}
 .cart-drawer .cart-header{position:sticky;top:0;z-index:2;background:var(--bg-2);}
+/* Mobile (test client du 30/12) : menu burger coupé à droite, bandeau posé sur les photos, menu plus haut que l'écran */
+@media(max-width:600px){
+.nav-outer{padding:0 .75rem;}
+nav{gap:.5rem;justify-content:space-between;}
+.nav-cta{padding:.5rem .8rem;white-space:nowrap;}
+.ticker-wrap{position:absolute;}
+.nav-mobile-menu{justify-content:safe center;gap:1rem;padding:8.5rem 1rem 7rem;overflow-y:auto;}
+.nav-mobile-menu a{font-size:1.5rem;line-height:1.25;}
+}
+@media(max-width:768px){.wa-float{display:none;}} /* déjà dans la barre du bas, il était à moitié caché derrière */
+@media(max-width:400px){
+.mob-bottom-nav{padding-left:.4rem;padding-right:.4rem;}
+.mob-bottom-nav a{padding:.2rem .25rem;}
+.mob-bottom-nav .mob-wa{padding:.5rem .7rem;}
+.shipping-grid{gap:.5rem !important;}
+.shipping-grid>div{padding:1rem .4rem !important;}
+}
+@media(max-width:350px){.nav-cta svg{display:none;}}
