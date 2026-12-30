@@ -941,7 +941,7 @@ document.addEventListener('click', function(e){
 </div>
 <button type="button" id="cart-clear" onclick="cartSystem.clearCart()" style="display:none;background:none;border:none;color:var(--muted);font-size:.78rem;text-decoration:underline;cursor:pointer;margin:.2rem auto .4rem;padding:.3rem .6rem;">🗑 Vider le panier</button>
 <div class="cart-footer">
-<div class="cart-zone-row">
+<div class="cart-zone-row" style="display:none"><!-- déduite du pays : voir ZONES -->
 <span class="label-total">Zone livraison</span>
 <select id="cart-zone" onchange="cartSystem.onZoneChange()">
 <option value="fr">France 🇫🇷</option>
@@ -950,7 +950,7 @@ document.addEventListener('click', function(e){
 </select>
 </div>
 <div class="cart-zone-row">
-<span class="label-total">Pays</span>
+<span class="label-total">Pays de livraison</span>
 <select id="cart-country" onchange="cartSystem.onCountryChange()">
 <option value="FR">France</option>
 <option value="ES">Espagne</option>
@@ -1410,24 +1410,24 @@ document.addEventListener('click', function(e){
       return !msg;
     },
 
-    // France choisie = zone France, sans que le client ait à le faire lui-même
-    onCountryChange() {
+    // Zones Colissimo 2026 (colissimo.entreprise.laposte.fr) : 1 = DE BE LU NL, 2 = AT ES IT PT.
+    // Suède et « autre pays » sont en zone 3 chez Colissimo ; Louma n'a pas de tarif zone 3, on garde la zone 2.
+    ZONES: { FR: 'fr', DE: 'r1', BE: 'r1', LU: 'r1', NL: 'r1', AT: 'r2', ES: 'r2', IT: 'r2', PT: 'r2', SE: 'r2', XX: 'r2' },
+    syncZone() {
       const country = document.getElementById('cart-country')?.value || 'FR';
       const zoneSel = document.getElementById('cart-zone');
-      if (zoneSel && country === 'FR' && zoneSel.value !== 'fr') { zoneSel.value = 'fr'; this.onZoneChange(); }
+      const z = this.ZONES[country] || 'r2';
+      if (!zoneSel || zoneSel.value === z) return false;
+      zoneSel.value = z;
+      return true;
+    },
+    onCountryChange() {
+      if (this.syncZone()) this.onZoneChange();
       this.onAddressChange();
     },
 
     onAddressChange() {
       const cp = (document.getElementById('cart-cp')?.value || '').trim();
-      const country = document.getElementById('cart-country')?.value || 'FR';
-      const zoneSel = document.getElementById('cart-zone');
-      // Pays étranger avec la zone France : prévenir tout de suite, sinon les frais affichés sont ceux de la France
-      if (zoneSel && country !== 'FR' && zoneSel.value === 'fr') {
-        const err = document.getElementById('cart-address-error');
-        if (err) { err.textContent = 'Choisis ta zone Europe ci-dessus pour voir les bons frais de livraison.'; err.style.display = 'block'; }
-        return;
-      }
       if (cp.replace(/\D/g, '').length >= 4) this.checkAddress();
       else { const err = document.getElementById('cart-address-error'); if (err) err.style.display = 'none'; }
     },
@@ -1442,13 +1442,6 @@ document.addEventListener('click', function(e){
       const pp = document.getElementById('paypal-button-container');
       if (pp) { pp.innerHTML = ''; this.renderPayPal(); }
       this.renderItems();
-      const zone = document.getElementById('cart-zone')?.value || 'fr';
-      const country = document.getElementById('cart-country')?.value || 'FR';
-      const err = document.getElementById('cart-address-error');
-      if (err && (country === 'FR') !== (zone === 'fr')) {
-        err.textContent = zone === 'fr' ? 'Choisis ta zone Europe ci-dessus pour voir les bons frais de livraison.' : 'Choisis aussi ton pays ci-dessous.';
-        err.style.display = 'block';
-      } else if (err) this.onAddressChange();
     },
 
     clearCart(skipConfirm) {
@@ -1694,6 +1687,7 @@ document.addEventListener('click', function(e){
     open() {
       document.getElementById('cart-drawer')?.classList.add('open');
       document.getElementById('cart-overlay')?.classList.add('open');
+      this.syncZone(); // le navigateur peut restaurer le pays sans prévenir
       this.renderItems();
     },
 
@@ -1751,6 +1745,13 @@ document.addEventListener('click', function(e){
   // et Ajouter des cartes générées par produits.js)
   window.cartSystem = cartSystem;
   cartSystem.init();
+  // Arrivée depuis une fiche produit (« Voir mon panier ») : ouvrir le panier directement
+  if (/[?&]panier=1/.test(location.search)) {
+    cartSystem.open();
+    history.replaceState(null, '', location.pathname);
+  }
+  // Retour arrière : relire le panier, une fiche produit a pu le modifier
+  window.addEventListener('pageshow', e => { if (e.persisted) { cartSystem.load(); cartSystem.updateCount(); cartSystem.renderItems(); } });
 
   // ═══════════════════════════════════════
   // FICHE PRODUIT MODAL
