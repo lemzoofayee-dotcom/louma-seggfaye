@@ -19,12 +19,12 @@ document.addEventListener('click', function(e){
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bissap Blanc du Sénégal | Louma by Seggfaye</title>
-<meta name="description" content="Variété blanche du bissap, plus douce que la rouge. Utilisée autant en jus qu'en cuisine.">
+<meta name="description" content="Bissap blanc (bissap bu weex) : hibiscus blanc du Sénégal, plus doux que le rouge. En jus ou en sauce, il apporte l'acidité sans colorer le plat.">
 <meta name="keywords" content="bissap blanc, bissap bu weex, épices &amp; condiments, epices africaines, condiments africains, produit senegalais, produits exotiques senegal, produits exotiques africains, epicerie africaine en ligne, iles du saloum, cuisine senegalaise">
 <link rel="canonical" href="https://seggfaye.com/produits/bissap-blanc.html">
 <!-- Open Graph -->
 <meta property="og:title" content="Bissap Blanc — Épice et condiment sénégalais | Louma by Seggfaye">
-<meta property="og:description" content="Variété blanche du bissap, plus douce que la rouge. Utilisée autant en jus qu'en cuisine.">
+<meta property="og:description" content="Bissap blanc (bissap bu weex) : hibiscus blanc du Sénégal, plus doux que le rouge. En jus ou en sauce, il apporte l'acidité sans colorer le plat.">
 <meta property="og:image" content="https://seggfaye.com/Bissap-blanc.webp">
 <meta property="og:url" content="https://seggfaye.com/produits/bissap-blanc.html">
 <meta property="og:type" content="product">
@@ -35,7 +35,7 @@ document.addEventListener('click', function(e){
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bissap Blanc — Épice et condiment sénégalais | Louma by Seggfaye">
-<meta name="twitter:description" content="Variété blanche du bissap, plus douce que la rouge. Utilisée autant en jus qu'en cuisine.">
+<meta name="twitter:description" content="Bissap blanc (bissap bu weex) : hibiscus blanc du Sénégal, plus doux que le rouge. En jus ou en sauce, il apporte l'acidité sans colorer le plat.">
 <meta name="twitter:image" content="https://seggfaye.com/Bissap-blanc.webp">
 <!-- Schema Product JSON-LD -->
 <script type="application/ld+json">
@@ -120,6 +120,13 @@ h1 { font-family:'Playfair Display',serif; font-size:2.2rem; font-weight:900; li
 
 .btn-wa { display:inline-flex; align-items:center; gap:.5rem; padding:.9rem 2rem; background:#25D366; color:#fff; font-weight:700; font-size:.95rem; border-radius:.6rem; border:none; cursor:pointer; transition:transform .15s; }
 .btn-wa:hover { transform:translateY(-2px); text-decoration:none; }
+.btn-panier { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; padding:.95rem 2rem; background:var(--gold); color:var(--bg); font-family:inherit; font-weight:800; font-size:1rem; border-radius:.6rem; border:none; cursor:pointer; }
+.btn-panier:disabled { opacity:.6; }
+.btn-panier + .btn-wa, .msg-panier + .btn-wa { justify-content:center; }
+.msg-panier { font-size:.85rem; font-weight:600; line-height:1.5; }
+.barre-panier { position:fixed; left:.75rem; right:.75rem; bottom:calc(.75rem + env(safe-area-inset-bottom)); z-index:50; max-width:520px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:.9rem 1.2rem; background:var(--gold); color:var(--bg); border-radius:999px; font-size:.9rem; box-shadow:0 6px 24px rgba(0,0,0,.5); }
+.barre-panier:hover { text-decoration:none; }
+.barre-panier[hidden] { display:none; }
 
 .detail-block { padding:1.5rem 0; border-top:1px solid var(--border); }
 .detail-block h2 { font-family:'Playfair Display',serif; font-size:1.2rem; font-weight:700; color:var(--cream); margin-bottom:.5rem; }
@@ -240,5 +247,6 @@ footer .footer-links a { color:var(--muted); margin:0 .4rem; }
   <p style="margin-top:.3rem;"><a href="https://wa.me/33652650395">WhatsApp</a> · <a href="https://www.tiktok.com/@seggfaye">TikTok</a></p>
 </footer>
 
+<script src="/panier-fiche.js?v=1" defer></script>
 </body>
 </html>

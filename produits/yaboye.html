@@ -19,12 +19,12 @@ document.addEventListener('click', function(e){
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yaboye (sardinelle) — Poisson frais du Sénégal | Louma</title>
-<meta name="description" content="Sardinelles fraîches congelées (yaboye), vendues au kilo.">
+<meta name="description" content="Yaboye : la sardinelle du Sénégal, congelée et vendue au kilo. Le poisson du quotidien, frit, grillé ou en sauce tomate. Livré en France et en Europe.">
 <meta name="keywords" content="yaye boye, yaboye, poissons frais, poisson frais senegal, poisson congele africain, produits halieutiques, produit senegalais, produits exotiques senegal, produits exotiques africains, epicerie africaine en ligne, iles du saloum, cuisine senegalaise">
 <link rel="canonical" href="https://seggfaye.com/produits/yaboye.html">
 <!-- Open Graph -->
 <meta property="og:title" content="Yaboye (sardinelle) — Poisson frais du Sénégal | Louma">
-<meta property="og:description" content="Sardinelles fraîches congelées (yaboye), vendues au kilo.">
+<meta property="og:description" content="Yaboye : la sardinelle du Sénégal, congelée et vendue au kilo. Le poisson du quotidien, frit, grillé ou en sauce tomate. Livré en France et en Europe.">
 <meta property="og:image" content="https://seggfaye.com/yaboye-tass.webp">
 <meta property="og:url" content="https://seggfaye.com/produits/yaboye.html">
 <meta property="og:type" content="product">
@@ -35,7 +35,7 @@ document.addEventListener('click', function(e){
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Yaboye (sardinelle) — Poisson frais du Sénégal | Louma">
-<meta name="twitter:description" content="Sardinelles fraîches congelées (yaboye), vendues au kilo.">
+<meta name="twitter:description" content="Yaboye : la sardinelle du Sénégal, congelée et vendue au kilo. Le poisson du quotidien, frit, grillé ou en sauce tomate. Livré en France et en Europe.">
 <meta name="twitter:image" content="https://seggfaye.com/yaboye-tass.webp">
 <!-- Schema Product JSON-LD -->
 <script type="application/ld+json">
@@ -120,6 +120,13 @@ h1 { font-family:'Playfair Display',serif; font-size:2.2rem; font-weight:900; li
 
 .btn-wa { display:inline-flex; align-items:center; gap:.5rem; padding:.9rem 2rem; background:#25D366; color:#fff; font-weight:700; font-size:.95rem; border-radius:.6rem; border:none; cursor:pointer; transition:transform .15s; }
 .btn-wa:hover { transform:translateY(-2px); text-decoration:none; }
+.btn-panier { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; padding:.95rem 2rem; background:var(--gold); color:var(--bg); font-family:inherit; font-weight:800; font-size:1rem; border-radius:.6rem; border:none; cursor:pointer; }
+.btn-panier:disabled { opacity:.6; }
+.btn-panier + .btn-wa, .msg-panier + .btn-wa { justify-content:center; }
+.msg-panier { font-size:.85rem; font-weight:600; line-height:1.5; }
+.barre-panier { position:fixed; left:.75rem; right:.75rem; bottom:calc(.75rem + env(safe-area-inset-bottom)); z-index:50; max-width:520px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:.9rem 1.2rem; background:var(--gold); color:var(--bg); border-radius:999px; font-size:.9rem; box-shadow:0 6px 24px rgba(0,0,0,.5); }
+.barre-panier:hover { text-decoration:none; }
+.barre-panier[hidden] { display:none; }
 
 .detail-block { padding:1.5rem 0; border-top:1px solid var(--border); }
 .detail-block h2 { font-family:'Playfair Display',serif; font-size:1.2rem; font-weight:700; color:var(--cream); margin-bottom:.5rem; }
@@ -162,6 +169,7 @@ footer .footer-links a { color:var(--muted); margin:0 .4rem; }
         <span class="prix">7.50€</span>
         <span class="prix-unite">/ kilo · minimum 2 kg</span>
       </div>
+      <button type="button" class="btn-panier" data-id="yaboye">🛒 Ajouter au panier</button>
       <a class="btn-wa" href="https://wa.me/33652650395?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20%3A%20Yaboye%20%287.50%E2%82%AC%20/%20kilo%29">Commander sur WhatsApp</a>
       <div class="delais-livraison" style="margin-top:1.2rem;padding:.9rem 1.1rem;border:1px solid var(--border-hi);border-radius:.6rem;font-size:.85rem;line-height:1.6;">
         <strong style="color:var(--gold);">🚚 Délais de livraison</strong><br>
@@ -207,5 +215,6 @@ footer .footer-links a { color:var(--muted); margin:0 .4rem; }
   <p style="margin-top:.3rem;"><a href="https://wa.me/33652650395">WhatsApp</a> · <a href="https://www.tiktok.com/@seggfaye">TikTok</a></p>
 </footer>
 
+<script src="/panier-fiche.js?v=1" defer></script>
 </body>
 </html>
