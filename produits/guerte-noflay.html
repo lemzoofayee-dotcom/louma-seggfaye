@@ -156,10 +156,10 @@ footer .footer-links a { color:var(--muted); margin:0 .4rem; }
 <main class="product-page">
   <div class="product-hero">
     <div class="product-gallery">
-      <img id="main-img" src="/Guerte-noflay.webp" alt="Guerte Noflay — Poudre d'arachide — Louma by Seggfaye">
+      <img id="main-img" src="/Guerte-noflay.webp" srcset="/assets/leger/Guerte-noflay.webp-400.webp 400w, /assets/leger/Guerte-noflay.webp-720.webp 720w, /Guerte-noflay.webp 800w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 55vw, (max-width:700px) 90vw, 406px" alt="Guerte Noflay — Poudre d'arachide — Louma by Seggfaye">
       <div class="gallery-thumbs">
-        <img src="/Guerte-noflay.webp" alt="Guerté noflay" class="gallery-thumb active" loading="lazy" onclick="document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');">
-        <img src="/guerte-toye.webp" alt="Guerté tooy" class="gallery-thumb" loading="lazy" onclick="document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');"></div>
+        <img src="/Guerte-noflay.webp" srcset="/assets/leger/Guerte-noflay.webp-400.webp 400w, /assets/leger/Guerte-noflay.webp-720.webp 720w, /Guerte-noflay.webp 800w" sizes="64px" alt="Guerté noflay" class="gallery-thumb active" loading="lazy" onclick="document.getElementById('main-img').removeAttribute('srcset');document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');">
+        <img src="/guerte-toye.webp" srcset="/assets/leger/guerte-toye.webp-400.webp 400w, /assets/leger/guerte-toye.webp-720.webp 720w, /guerte-toye.webp 800w" sizes="64px" alt="Guerté tooy" class="gallery-thumb" loading="lazy" onclick="document.getElementById('main-img').removeAttribute('srcset');document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');"></div>
       
     </div>
 
@@ -230,19 +230,19 @@ footer .footer-links a { color:var(--muted); margin:0 .4rem; }
         <h2>Produits similaires</h2>
         <div class="similar-grid">
           <a class="similar-card" href="/produits/thiere-champion.html">
-            <img src="/thiere-studio.webp" alt="Thiéré Lalo (couscous de mil)" loading="lazy">
+            <img src="/thiere-studio.webp" srcset="/assets/leger/thiere-studio.webp-400.webp 400w, /assets/leger/thiere-studio.webp-720.webp 720w, /thiere-studio.webp 1000w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:600px) 45vw, 200px" alt="Thiéré Lalo (couscous de mil)" loading="lazy">
             <span>Thiéré Lalo (couscous de mil)</span>
           </a>
           <a class="similar-card" href="/produits/arraw-dugup.html">
-            <img src="/arraw.webp" alt="Arraw Dugup (mil)" loading="lazy">
+            <img src="/arraw.webp" srcset="/assets/leger/arraw.webp-400.webp 400w, /arraw.webp 599w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:600px) 45vw, 200px" alt="Arraw Dugup (mil)" loading="lazy">
             <span>Arraw Dugup (mil)</span>
           </a>
           <a class="similar-card" href="/produits/ciakri.html">
-            <img src="/thiakry1.webp" alt="Thiakry" loading="lazy">
+            <img src="/thiakry1.webp" srcset="/assets/leger/thiakry1.webp-400.webp 400w, /thiakry1.webp 600w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:600px) 45vw, 200px" alt="Thiakry" loading="lazy">
             <span>Thiakry</span>
           </a>
           <a class="similar-card" href="/produits/sankal-duggup.html">
-            <img src="/sankal-studio.webp" alt="Sankal Duggup" loading="lazy">
+            <img src="/sankal-studio.webp" srcset="/assets/leger/sankal-studio.webp-400.webp 400w, /assets/leger/sankal-studio.webp-720.webp 720w, /sankal-studio.webp 1000w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:600px) 45vw, 200px" alt="Sankal Duggup" loading="lazy">
             <span>Sankal Duggup</span>
           </a>
         </div>

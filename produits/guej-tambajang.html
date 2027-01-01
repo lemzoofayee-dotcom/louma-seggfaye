@@ -189,19 +189,19 @@ footer .footer-links a { color:var(--muted); margin:0 .4rem; }
 <main class="product-page">
   <div class="product-hero">
     <div class="product-gallery">
-      <img id="main-img" src="/guedj-tambajang-1.webp" alt="Guedj Tambajang — Louma by Seggfaye">
+      <img id="main-img" src="/guedj-tambajang-1.webp" srcset="/assets/leger/guedj-tambajang-1.webp-400.webp 400w, /assets/leger/guedj-tambajang-1.webp-720.webp 720w, /guedj-tambajang-1.webp 1200w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 55vw, (max-width:700px) 90vw, 406px" alt="Guedj Tambajang — Louma by Seggfaye">
       <div class="gallery-thumbs">
-        <img src="/guedj-tambajang-1.webp" alt="Guedj Tambajang — photo 1"
+        <img src="/guedj-tambajang-1.webp" srcset="/assets/leger/guedj-tambajang-1.webp-400.webp 400w, /assets/leger/guedj-tambajang-1.webp-720.webp 720w, /guedj-tambajang-1.webp 1200w" sizes="64px" alt="Guedj Tambajang — photo 1"
              class="gallery-thumb active" loading="lazy"
-             onclick="document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');">
+             onclick="document.getElementById('main-img').removeAttribute('srcset');document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');">
         
-        <img src="/guedj-tambajang-3.webp" alt="Guedj Tambajang — photo 2"
+        <img src="/guedj-tambajang-3.webp" srcset="/assets/leger/guedj-tambajang-3.webp-400.webp 400w, /assets/leger/guedj-tambajang-3.webp-720.webp 720w, /guedj-tambajang-3.webp 1200w" sizes="64px" alt="Guedj Tambajang — photo 2"
              class="gallery-thumb" loading="lazy"
-             onclick="document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');">
+             onclick="document.getElementById('main-img').removeAttribute('srcset');document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');">
         
-        <img src="/guedj-tambajang-2.webp" alt="Guedj Tambajang — photo 3"
+        <img src="/guedj-tambajang-2.webp" srcset="/assets/leger/guedj-tambajang-2.webp-400.webp 400w, /assets/leger/guedj-tambajang-2.webp-720.webp 720w, /guedj-tambajang-2.webp 1200w" sizes="64px" alt="Guedj Tambajang — photo 3"
              class="gallery-thumb" loading="lazy"
-             onclick="document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');"></div>
+             onclick="document.getElementById('main-img').removeAttribute('srcset');document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');"></div>
     </div>
 
     <div class="product-info">
@@ -260,19 +260,19 @@ footer .footer-links a { color:var(--muted); margin:0 .4rem; }
         <h2>Produits similaires</h2>
         <div class="similar-grid">
           <a class="similar-card" href="/produits/crevettes-sechees.html">
-            <img src="/crevette1.webp" alt="Crevettes séchées" loading="lazy">
+            <img src="/crevette1.webp" srcset="/assets/leger/crevette1.webp-400.webp 400w, /crevette1.webp 600w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:600px) 45vw, 200px" alt="Crevettes séchées" loading="lazy">
             <span>Crevettes séchées</span>
           </a>
           <a class="similar-card" href="/produits/yoxos.html">
-            <img src="/yoxos-saloum-1.webp" alt="Yoxos" loading="lazy">
+            <img src="/yoxos-saloum-1.webp" srcset="/assets/leger/yoxos-saloum-1.webp-400.webp 400w, /yoxos-saloum-1.webp 600w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:600px) 45vw, 200px" alt="Yoxos" loading="lazy">
             <span>Yoxos</span>
           </a>
           <a class="similar-card" href="/produits/pagne.html">
-            <img src="/pagne-conv.webp" alt="Pagne (coques)" loading="lazy">
+            <img src="/pagne-conv.webp" srcset="/assets/leger/pagne-conv.webp-400.webp 400w, /assets/leger/pagne-conv.webp-720.webp 720w, /pagne-conv.webp 800w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:600px) 45vw, 200px" alt="Pagne (coques)" loading="lazy">
             <span>Pagne (coques)</span>
           </a>
           <a class="similar-card" href="/produits/tuffa.html">
-            <img src="/tuffa.webp" alt="Toufa" loading="lazy">
+            <img src="/tuffa.webp" srcset="/assets/leger/tuffa.webp-400.webp 400w, /tuffa.webp 600w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:600px) 45vw, 200px" alt="Toufa" loading="lazy">
             <span>Toufa</span>
           </a>
         </div>

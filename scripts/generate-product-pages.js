@@ -136,7 +136,7 @@ function generatePage(p, allProducts) {
     ? p.gallery.map((img, i) => `
         <img src="/${escapeHtml(img)}" alt="${escapeHtml(p.nom)} — photo ${i+1}"
              class="gallery-thumb${i===0?' active':''}" loading="lazy"
-             onclick="document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');">`
+             onclick="document.getElementById('main-img').removeAttribute('srcset');document.getElementById('main-img').src=this.src;document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active');">`
     ).join('\n        ')
     : '';
 
@@ -372,4 +372,5 @@ sitemap = sitemap.replace('</urlset>', `${productBlock}</urlset>`);
 fs.writeFileSync(sitemapPath, sitemap, 'utf8');
 
 console.log(`✅ ${count} pages produits générées dans /produits/`);
+console.log('👉 Ensuite : node scripts/images/alleger.mjs (images légères)');
 console.log(`✅ sitemap.xml mis à jour (${3 + count} URLs)`);
