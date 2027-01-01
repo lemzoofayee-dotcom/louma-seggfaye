@@ -985,7 +985,7 @@ return 'https://wa.me/33652650395?text=' + msg;
 }
 function buildProdCard(p) {
 const imgContent = p.image
-? `<img alt="${p.nom}" src="${p.image}" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;"/>`
+? `<img alt="${p.nom}" src="${p.image}" srcset="/assets/leger/${p.image}-400.webp 400w, /assets/leger/${p.image}-720.webp 720w" sizes="(min-resolution:2.5dppx) 130px, 230px" onerror="this.onerror=null;this.removeAttribute('srcset')" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;"/>`
 : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3rem;">📦</div>`;
 let badgeHtml = '';
 if (!p.stock) {
