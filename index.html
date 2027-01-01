@@ -114,7 +114,7 @@ document.addEventListener('click', function(e){
 <link rel="preload" href="/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="/fonts/playfair-normal.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="logo-seggfaye.webp" as="image" type="image/webp"/>
-<link rel="preload" href="crevettesechees.webp" as="image" type="image/webp" fetchpriority="high"/>
+<link rel="preload" href="crevettesechees.webp" as="image" imagesrcset="/assets/leger/crevettesechees.webp-400.webp 400w, /assets/leger/crevettesechees.webp-720.webp 720w, /crevettesechees.webp 800w" imagesizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:1000px) 50vw, 320px" type="image/webp" fetchpriority="high"/>
 <link rel="dns-prefetch" href="https://www.paypal.com"/>
 <link rel="dns-prefetch" href="https://www.tiktok.com"/>
 <style>@font-face{font-family:'Playfair Display';font-style:italic;font-weight:700;font-display:swap;src:url(/fonts/playfair-italic-700.woff) format('woff')}
@@ -279,10 +279,10 @@ document.addEventListener('click', function(e){
 </div>
 <div class="hero-right">
 <div class="hero-photos">
-<div class="hero-photo hp1"><img alt="Crevettes séchées" src="crevettesechees.webp" width="800" height="600" fetchpriority="high"/></div>
-<div class="hero-photo hp2"><img alt="Yeet séché" src="yeet.webp" width="600" height="800" loading="lazy"/></div>
-<div class="hero-photo hp3"><img alt="Netetou Barre" src="netetou-barre.webp" width="574" height="800" loading="lazy"/></div>
-<div class="hero-photo hp4"><img alt="Guedj Beurre" src="guedji-beurre.webp" width="800" height="600" loading="lazy"/></div>
+<div class="hero-photo hp1"><img alt="Crevettes séchées" src="crevettesechees.webp" srcset="/assets/leger/crevettesechees.webp-400.webp 400w, /assets/leger/crevettesechees.webp-720.webp 720w, /crevettesechees.webp 800w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:1000px) 50vw, 320px" width="800" height="600" fetchpriority="high"/></div>
+<div class="hero-photo hp2"><img alt="Yeet séché" src="yeet.webp" srcset="/assets/leger/yeet.webp-400.webp 400w, /yeet.webp 600w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:1000px) 50vw, 320px" width="600" height="800" loading="lazy"/></div>
+<div class="hero-photo hp3"><img alt="Netetou Barre" src="netetou-barre.webp" srcset="/assets/leger/netetou-barre.webp-400.webp 400w, /netetou-barre.webp 574w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:1000px) 50vw, 320px" width="574" height="800" loading="lazy"/></div>
+<div class="hero-photo hp4"><img alt="Guedj Beurre" src="guedji-beurre.webp" srcset="/assets/leger/guedji-beurre.webp-400.webp 400w, /assets/leger/guedji-beurre.webp-720.webp 720w, /guedji-beurre.webp 800w" sizes="(max-width:700px) and (min-resolution:2.5dppx) 30vw, (max-width:1000px) 50vw, 320px" width="800" height="600" loading="lazy"/></div>
 </div>
 <div class="hero-logo-overlay">
 <div class="logo-shell">
@@ -301,7 +301,7 @@ document.addEventListener('click', function(e){
 <section class="fish-band" aria-label="Poissons du Sénégal">
 <div class="fish-band-in">
 <div class="fish-band-pics">
-<img alt="Thiof découpé en carton de 5 kg" src="thiof-decoupe.webp" width="640" height="400" loading="lazy"/>
+<img alt="Thiof découpé en carton de 5 kg" src="thiof-decoupe.webp" srcset="/assets/leger/thiof-decoupe.webp-400.webp 400w, /thiof-decoupe.webp 640w" sizes="120px" width="640" height="400" loading="lazy"/>
 <img alt="Yakh (carpe rouge) en carton de 5 kg" src="yakh-carpe-rouge.webp" width="640" height="400" loading="lazy"/>
 </div>
 <div class="fish-band-txt">
@@ -2221,7 +2221,7 @@ document.addEventListener('click', function(e){
   </ul>
 </nav>
 
-<script src="produits.js?v=20261231c"></script>
+<script src="produits.js?v=20270101b"></script>
 <script>
 /* ── PARTICULES DORÉES HERO ── */
 (function() {
